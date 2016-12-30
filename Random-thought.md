@@ -1,11 +1,13 @@
 ## Register Container Itself Using Autofac
 
-Ok so my code contained this :
 
-`public void Add(string playerName)
-        {
-            var player = DependencyInjectionProvider.Builder.Resolve<IPlayer>();
-            ...`
+`Ok so my code contained this :
+
+public void Add(string playerName) 
+{
+    var player = DependencyInjectionProvider.Builder.Resolve<IPlayer>();
+    ...
+`
 
 Don't like that IPlayerPool use DependencyInjectionProvider but can't manage to find a way to avoid it
 in a perfect world I would like to auto inject a fresh instance of IPlayer
